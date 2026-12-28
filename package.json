@@ -1,0 +1,10 @@
+{
+  "name":"godot-path-audit",
+  "version":"0.2.0",
+  "type":"module",
+  "private":true,
+  "bin":{"godot-path-audit":"audit.mjs"},
+  "scripts":{"test":"node --test"},
+  "engines":{"node":">=20"}
+}
+
